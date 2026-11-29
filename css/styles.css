@@ -3,14 +3,12 @@
    1. CONFIGURAÇÕES GERAIS
 ========================================== */
 
-/* Reset dos estilos padrão do navegador */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Configurações principais da página */
 html {
     scroll-behavior: smooth;
 }
@@ -37,14 +35,13 @@ header {
     align-items: center;
 }
 
-/* Logo */
 .logo {
     color: #ffffff;
     font-size: 26px;
     font-weight: bold;
+    text-decoration: none;
 }
 
-/* Links do menu */
 .nav-links {
     display: flex;
     list-style: none;
@@ -70,13 +67,12 @@ header {
     min-height: 500px;
     background: linear-gradient(135deg, #1c1c1c, #454545);
     color: #ffffff;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     text-align: center;
-    padding: 80px 20px; animation: heroEntrance 1s ease-out both;
+    padding: 80px 20px;
+    animation: heroEntrance 1s ease-out both;
 }
 
 .hero-content {
@@ -102,23 +98,19 @@ header {
     display: inline-block;
     background-color: #e9a23b;
     color: #1c1c1c;
-
     padding: 14px 30px;
     border: none;
     border-radius: 6px;
-
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-
-    transition: all 0.3s ease; transition: all 0.3s ease;
-cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
 }
 
 .btn-primary:hover {
     background-color: #ffffff;
     transform: translateY(-4px);
-
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
 }
 
@@ -163,53 +155,36 @@ h2 {
     background-color: #eeeeee;
 }
 
-/* Organização dos projetos em Grid */
 .project-grid {
     display: grid;
-
     grid-template-columns: repeat(3, 1fr);
-
     gap: 30px;
     margin-top: 40px;
 }
 
-/* Cards individuais */
 .project-card {
     background-color: #ffffff;
     border-radius: 10px;
     overflow: hidden;
-
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-
-    transition: transform 0.3s ease, box-shadow 0.3s ease; transition: transform 0.3s ease, box-shadow 0.3s ease; /* EFEITO DOS CARDS */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
 .project-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
 }
-}
 
-/* Efeito ao passar o mouse */
-.project-card:hover {
-    transform: translateY(-8px);
-
-    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
-}
-
-/* Imagens ilustrativas dos projetos */
 .project-image {
     height: 200px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     color: #ffffff;
     font-size: 24px;
     font-weight: bold;
 }
 
-/* Cores individuais dos projetos */
 .project-card:nth-child(1) .project-image {
     background: linear-gradient(135deg, #d58b48, #70452d);
 }
@@ -222,7 +197,6 @@ h2 {
     background: linear-gradient(135deg, #729b75, #294e36);
 }
 
-/* Textos dos cards */
 .project-card h3 {
     padding: 20px 20px 5px;
     color: #222222;
@@ -255,17 +229,15 @@ h2 {
 footer {
     background-color: #1c1c1c;
     color: #ffffff;
-
     text-align: center;
     padding: 25px;
 }
 
 /* ==========================================
-   10. ANIMAÇÃO DA PÁGINA
+   10. ANIMAÇÕES
 ========================================== */
 
 @keyframes aparecer {
-
     from {
         opacity: 0;
         transform: translateY(30px);
@@ -275,7 +247,18 @@ footer {
         opacity: 1;
         transform: translateY(0);
     }
+}
 
+@keyframes heroEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* ==========================================
@@ -283,7 +266,6 @@ footer {
 ========================================== */
 
 @media (max-width: 768px) {
-
     .navbar {
         flex-direction: column;
         gap: 15px;
@@ -294,13 +276,8 @@ footer {
     }
 
     .project-grid {
-        grid-template-columns: repeat(2, 1fr); .project-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 28px;
-}
+        grid-template-columns: repeat(2, 1fr);
     }
-
 }
 
 /* ==========================================
@@ -308,7 +285,6 @@ footer {
 ========================================== */
 
 @media (max-width: 480px) {
-
     .nav-links {
         gap: 0.5rem;
     }
@@ -328,35 +304,17 @@ footer {
     .about,
     .projects,
     .contact {
-        padding: 55px 6%; 
+        padding: 55px 6%;
     }
-@media (max-width: 768px) {
-
-    .hero h1 {
-        font-size: 36px;
-    }
-
-    .project-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
 }
-}/* ANIMAÇÃO DA APRESENTAÇÃO INICIAL */
 
-@keyframes heroEntrance {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
+/* ==========================================
+   13. SELETORES E COMBINADORES
+========================================== */
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-} 
 /* Seletor de elemento */
 body {
-    font-family: 'Segoe UI', sans-serif;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
 }
 
 /* Seletor de classe */
